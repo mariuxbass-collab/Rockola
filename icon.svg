@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#000000"/>
+  <!-- First C in Light Blue (#38BDF8) -->
+  <path
+    d="M238 178 A92 92 0 1 0 238 334"
+    fill="none"
+    stroke="#38BDF8"
+    stroke-width="46"
+    stroke-linecap="round"
+  />
+  <!-- Second C in Pure White (#FFFFFF) -->
+  <path
+    d="M398 178 A92 92 0 1 0 398 334"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="46"
+    stroke-linecap="round"
+  />
+  <!-- Minimalist accent bar in Light Blue -->
+  <rect x="132" y="388" width="248" height="14" rx="7" fill="#38BDF8" opacity="0.9"/>
+</svg>
