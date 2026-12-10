@@ -1,0 +1,8 @@
+{
+  "name": "Rockola",
+  "description": "Rockola interactiva para gestionar listas de bandas y géneros, abrir en YouTube Music o Spotify, y controlar amplificador y tono con perillas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
